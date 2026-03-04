@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Ramakanth 👋
 
-<!--
-**ramakanth-p/ramakanth-p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mainframe Developer | COBOL | CICS | DB2 | JCL
 
-Here are some ideas to get you started:
+I build enterprise-style mainframe applications demonstrating:
+- Online transaction processing using CICS
+- Batch processing using COBOL and DB2
+- Report generation and sequential file processing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### Customer Account Inquiry System
+COBOL + CICS online transaction system
+
+https://github.com/ramakanth-p/Customer-Account-Inquiry-CICS
+
+### Employee Account Batch Reporting
+COBOL + DB2 batch processing with report generation
+
+https://github.com/ramakanth-p/Employee-Account-Batch-Reporting
+
+## Skills
+
+COBOL  
+CICS  
+DB2  
+JCL  
+Batch Processing  
+Mainframe Application Development
